@@ -1,0 +1,9 @@
+{
+  "versions": {
+    "v26.01.18": {
+      "key": "remarkable_koreader_installer_activation_secret_key_ga_v26.01.18",
+      "default_duration_days": 90
+    }
+  },
+  "default_version": "v26.01.18"
+}
